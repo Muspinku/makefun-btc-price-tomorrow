@@ -11,7 +11,7 @@
 // exactly this text, no trailing newline, so the gate sees 1-280
 // characters of UTF-8 and nothing else.
 //
-// The entry (revision 2):
+// The entry (revision 3, final):
 // v1 (218): "Bitcoin closes at $44,600: Friday's $3.8B liquidation flush
 // bottomed at $40,833 and buyers reclaimed $44,600, so the close holds
 // just under the $45,000 supply wall as shorts cover into the
@@ -29,7 +29,7 @@
 // smallest text that still carries the full argument.
 
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
